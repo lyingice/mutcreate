@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "mutcreate:block/blue_diamond_water_wheel/block",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "mutcreate:block/blue_diamond_water_wheel/block",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "mutcreate:block/blue_diamond_water_wheel/block",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "mutcreate:block/blue_diamond_water_wheel/block",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "mutcreate:block/blue_diamond_water_wheel/block"
+    },
+    "facing=west": {
+      "model": "mutcreate:block/blue_diamond_water_wheel/block",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

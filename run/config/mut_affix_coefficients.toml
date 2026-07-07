@@ -1,0 +1,61 @@
+["印记类 - 每级伤害/恢复加成"]
+	#剧毒印记：每级中毒伤害加成
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	poison_mark_coefficient = 0.5
+	#灼烧印记：每级火焰伤害加成
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	fire_mark_coefficient = 0.5
+	#凋零印记：每级凋零伤害加成
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	wither_mark_coefficient = 0.5
+
+["增幅类 - 每级倍率/加成"]
+	#再生印记：每级生命恢复加成
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	regeneration_mark_coefficient = 0.5
+	#力量祝福：每级近战伤害倍率
+	# Default: 0.05
+	# Range: 0.0 ~ 1.0
+	strength_blessing_coefficient = 0.05
+	#神射手：每级弹射物伤害倍率
+	# Default: 0.075
+	# Range: 0.0 ~ 1.0
+	sharpshooter_coefficient = 0.075
+	#贯穿之矛：每级戳击伤害倍率
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	piercing_spear_stab_coefficient = 0.1
+	#贯穿之矛：每级冲刺伤害倍率
+	# Default: 0.05
+	# Range: 0.0 ~ 1.0
+	piercing_spear_charge_coefficient = 0.05
+	#势能印记：每级下落攻击伤害倍率
+	# Default: 0.125
+	# Range: 0.0 ~ 1.0
+	momentum_coefficient = 0.125
+	#潮涌之力：每级水中攻击倍率
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	tidal_surge_water_coefficient = 0.1
+	#潮涌之力：每级雨天攻击倍率
+	# Default: 0.05
+	# Range: 0.0 ~ 1.0
+	tidal_surge_rain_coefficient = 0.05
+	#大胃袋：每级自然恢复加成
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	big_stomach_coefficient = 0.5
+	#能量转化：每级耐久恢复加成
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	energy_conversion_coefficient = 0.5
+
+["等级限制"]
+	#全身装备总等级上限
+	# Default: 99
+	# Range: 1 ~ 999
+	total_max_level = 99

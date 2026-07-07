@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:iron_ingot"
+    },
+    "B": {
+      "tag": "c:glass_blocks"
+    }
+  },
+  "result": {
+    "id": "mutcreate:iron_diving_helmet",
+    "count": 1
+  }
+}

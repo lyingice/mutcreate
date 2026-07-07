@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "mutcreate:debris_log_water_wheel",
+    "mutcreate:large_debris_log_water_wheel",
+    "mutcreate:large_debris_log_water_wheel_structural"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "net.mcreator.mutcreate.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "NetheriteDivingHandlerMixin",
+    "LavaSwimmingMixin",
+    "BacktankBlockEntityMixin",
+    "BacktankUtilMixin"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "minVersion": "0.8.4"
+}

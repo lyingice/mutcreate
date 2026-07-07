@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "mut:gilding_upgrade_template"
+  },
+  "base": {
+    "item": "mutcreate:steel_water_wheel"
+  },
+  "addition": {
+    "item": "mut:gilding_ingot"
+  },
+  "result": {
+    "id": "mutcreate:gilding_water_wheel",
+    "count": 1
+  }
+}

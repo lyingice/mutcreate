@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "mutcreate:steel_diving_helmet",
+    "mutcreate:iron_diving_helmet",
+    "mutcreate:advanced_steel_diving_helmet",
+    "mutcreate:netherite_copper_diving_helmet"
+  ]
+}

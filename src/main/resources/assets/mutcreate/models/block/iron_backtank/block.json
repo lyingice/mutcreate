@@ -1,0 +1,7 @@
+{
+  "parent": "mutcreate:block/netherite_copper_backtank/block",
+  "textures": {
+    "0": "mutcreate:block/iron_backtank",
+    "particle": "mutcreate:block/iron_backtank"
+  }
+}

@@ -1,0 +1,68 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT License"
+
+[[mods]]
+modId="mutcreate"
+version="0.1.0"
+displayName="MUT Create Power"
+displayURL="https://mcreator.net"
+logoFile="logo.png"
+credits="Created using mod maker MCreator - https://mcreator.net/about"
+authors="Lyingice"
+description="\u66F4\u591A\u953B\u9020\u6A21\u677F\u7684\u673A\u68B0\u52A8\u529B\u9644\u5C5E"
+
+# Start of user code block mod configuration
+# End of user code block mod configuration
+
+[[mixins]]
+config = "mutcreate.mixins.json"
+
+# Start of user code block custom mixins
+[[mixins]]
+config = "mutcreate.mixins.client.json"
+# End of user code block custom mixins
+
+[[dependencies.mutcreate]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.190,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.mutcreate]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.mutcreate]]
+modId="mut"
+type="required"
+versionRange="[0.4.3,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.mutcreate]]
+modId="create_"
+type="optional"
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.mutcreate]]
+modId="nexus_compiler"
+type="optional"
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.mutcreate]]
+modId="jei"
+type="optional"
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"
+
+
+# Start of user code block dependencies configuration
+# End of user code block dependencies configuration

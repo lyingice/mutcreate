@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "mutcreate:netherite_copper_backtank",
+    "mutcreate:steel_backtank",
+    "mutcreate:iron_backtank",
+    "mutcreate:advanced_steel_backtank"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+	"parent": "mutcreate:block/debris_log_water_wheel/textures",
+	"loader": "neoforge:obj",
+	"flip_v": true,
+	"model": "create:models/block/water_wheel/water_wheel_item.obj",
+	"textures": {
+      "log": "mut:block/log_debris_side",
+      "planks": "mut:block/debris_planks"
+    }
+}

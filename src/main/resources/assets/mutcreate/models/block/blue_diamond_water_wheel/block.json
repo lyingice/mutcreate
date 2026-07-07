@@ -1,0 +1,7 @@
+{
+  "parent": "create:block/water_wheel/block",
+  "textures": {
+    "0": "mutcreate:block/blue_diamond_gearbox",
+    "particle": "mutcreate:block/blue_diamond_gearbox"
+  }
+}

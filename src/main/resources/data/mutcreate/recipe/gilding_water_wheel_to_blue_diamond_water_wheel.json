@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "mut:blue_diamond_upgrade_template"
+  },
+  "base": {
+    "item": "mutcreate:gilding_water_wheel"
+  },
+  "addition": {
+    "item": "mut:blue_diamond_ingot"
+  },
+  "result": {
+    "id": "mutcreate:blue_diamond_water_wheel",
+    "count": 1
+  }
+}

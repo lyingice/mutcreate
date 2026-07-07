@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "mut:steel_upgrade_template"
+  },
+  "base": {
+    "item": "mutcreate:debris_log_water_wheel"
+  },
+  "addition": {
+    "item": "mut:steel_ingot"
+  },
+  "result": {
+    "id": "mutcreate:steel_water_wheel",
+    "count": 1
+  }
+}

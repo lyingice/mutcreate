@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "BCB",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "mut:log_debris"
+    },
+    "B": {
+      "item": "mut:debris_planks"
+    },
+    "C": {
+      "item": "mutcreate:debris_log_water_wheel"
+    }
+  },
+  "result": {
+    "id": "mutcreate:large_debris_log_water_wheel",
+    "count": 1
+  }
+}

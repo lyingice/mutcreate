@@ -1,0 +1,13 @@
+{
+  "parent": "block/block",
+  "ambientocclusion": false,
+  "textures": {
+    "axis": "create:block/axis",
+    "axis_top": "create:block/axis_top",
+    "metal": "create:block/waterwheel_metal",
+    "log": "minecraft:block/obsidian",
+    "planks": "minecraft:block/obsidian",
+    "log_top": "minecraft:block/obsidian",
+    "particle": "minecraft:block/obsidian"
+  }
+}

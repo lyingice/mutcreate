@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mutcreate:steel_water_wheel"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "mutcreate:blocks/steel_water_wheel"
+}

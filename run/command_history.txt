@@ -1,0 +1,8 @@
+/gamerule doMobSpawning false
+/kill @e
+/kill @e[type=minecraft:slime]
+/time set day
+/gamerule doDaylightCycle false
+/give @a mutcreate:debris_log_water_wheel
+/reload
+/give @a mutcreate:obsidian_water_wheel

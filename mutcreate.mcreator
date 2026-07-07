@@ -1,0 +1,283 @@
+{
+  "mod_elements": [
+    {
+      "name": "MutCreate",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mut_create",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "NetheriteCopperDiving",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "netherite_copper_diving",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/mutcreate/models/item/netherite_copper_diving_helmet.json",
+          "src/main/java/net/mcreator/mutcreate/item/NetheriteCopperDivingItem.java",
+          "src/main/resources/assets/mutcreate/models/item/netherite_copper_diving_boots.json"
+        ]
+      }
+    },
+    {
+      "name": "SteelDiving",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "steel_diving",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/mutcreate/models/item/steel_diving_boots.json",
+          "src/main/java/net/mcreator/mutcreate/item/SteelDivingItem.java",
+          "src/main/resources/assets/mutcreate/models/item/steel_diving_helmet.json"
+        ]
+      }
+    },
+    {
+      "name": "NetheriteDivingHandler",
+      "type": "mixin",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "netherite_diving_handler",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/mutcreate/mixin/NetheriteDivingHandlerMixin.java"
+        ]
+      }
+    },
+    {
+      "name": "LavaSwimming",
+      "type": "mixin",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "lava_swimming",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/mutcreate/mixin/LavaSwimmingMixin.java"
+        ]
+      }
+    },
+    {
+      "name": "IronDiving",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "iron_diving",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/mutcreate/item/IronDivingItem.java",
+          "src/main/resources/assets/mutcreate/models/item/iron_diving_boots.json",
+          "src/main/resources/assets/mutcreate/models/item/iron_diving_helmet.json"
+        ]
+      }
+    },
+    {
+      "name": "AdvancedSteelDiving",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "advanced_steel_diving",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/mutcreate/models/item/advanced_steel_diving_boots.json",
+          "src/main/java/net/mcreator/mutcreate/item/AdvancedSteelDivingItem.java",
+          "src/main/resources/assets/mutcreate/models/item/advanced_steel_diving_helmet.json"
+        ]
+      }
+    },
+    {
+      "name": "BacktankBlockEntity",
+      "type": "mixin",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "backtank_block_entity",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/mutcreate/mixin/BacktankBlockEntityMixin.java"
+        ]
+      }
+    },
+    {
+      "name": "BacktankUtil",
+      "type": "mixin",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "backtank_util",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/mutcreate/mixin/BacktankUtilMixin.java"
+        ]
+      }
+    },
+    {
+      "name": "HeavyWater",
+      "type": "fluid",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "heavy_water",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/mutcreate/blockstates/heavy_water.json",
+          "src/main/java/net/mcreator/mutcreate/fluid/types/HeavyWaterFluidType.java",
+          "src/main/resources/assets/mutcreate/models/item/heavy_water_bucket.json",
+          "src/main/java/net/mcreator/mutcreate/fluid/HeavyWaterFluid.java",
+          "src/main/java/net/mcreator/mutcreate/item/HeavyWaterItem.java",
+          "src/main/resources/assets/mutcreate/models/block/heavy_water.json",
+          "src/main/java/net/mcreator/mutcreate/block/HeavyWaterBlock.java"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {
+    "ITEMS:minecraft:head_armor": [
+      "~CUSTOM:AdvancedSteelDiving.helmet",
+      "~CUSTOM:IronDiving.helmet",
+      "~CUSTOM:SteelDiving.helmet",
+      "~CUSTOM:NetheriteCopperDiving.helmet"
+    ],
+    "ITEMS:minecraft:foot_armor": [
+      "~CUSTOM:AdvancedSteelDiving.boots",
+      "~CUSTOM:IronDiving.boots",
+      "~CUSTOM:SteelDiving.boots",
+      "~CUSTOM:NetheriteCopperDiving.boots"
+    ],
+    "BLOCKS:minecraft:replaceable": [
+      "~CUSTOM:HeavyWater"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item_group.mutcreate.mut_create": "Mut Create",
+      "item.mutcreate.netherite_copper_diving_helmet": "Netherite Copper Diving Helmet",
+      "item.mutcreate.netherite_copper_diving_boots": "Netherite Copper Diving Boots",
+      "item.mutcreate.steel_diving_boots": "Steel Diving Boots",
+      "item.mutcreate.steel_diving_helmet": "Steel Diving Helmet",
+      "item.mutcreate.netherite_copper_backtank": "Netherite Copper Backtank ",
+      "item.mutcreate.steel_backtank": "Steel Backtank ",
+      "block.mutcreate.netherite_copper_backtank": "Netherite Copper Backtank",
+      "block.mutcreate.steel_backtank": "Steel Backtank",
+      "item.mutcreate.iron_diving_helmet": "Iron Diving Helmet",
+      "item.mutcreate.iron_diving_boots": "Iron Diving Boots",
+      "item.mutcreate.advanced_steel_diving_helmet": "Advanced Steel Diving Helmet",
+      "item.mutcreate.advanced_steel_diving_boots": "Advanced Steel Diving Boots",
+      "item.mutcreate.iron_backtank": "Iron Backtank",
+      "item.mutcreate.advanced_steel_backtank": "Advanced Steel Backtank ",
+      "block.mutcreate.iron_backtank": "Iron Backtank ",
+      "block.mutcreate.advanced_steel_backtank": "Iron Backtank",
+      "item.mutcreate.debris_log_water_wheel": "Debris Log Water Wheel ",
+      "block.mutcreate.debris_log_water_wheel": "Debris Log Water Wheel ",
+      "item.mutcreate.large_debris_log_water_wheel": "Large Debris Log Water Wheel",
+      "block.mutcreate.large_debris_log_water_wheel": "Large Debris Log Water Wheel",
+      "fluid.mutcreate.heavy_water": "Heavy Water",
+      "fluid_type.mutcreate.heavy_water": "Heavy Water",
+      "block.mutcreate.heavy_water": "Heavy Water",
+      "item.mutcreate.heavy_water_bucket": "Heavy Water Bucket",
+      "item.mutcreate.heavy_water_bucket.description_0": "Provide extra stress and speed for special water wheel.",
+      "item.mutcreate.obsidian_water_wheel": "Obsidian Water_Wheel",
+      "block.mutcreate.obsidian_water_wheel": "Obsidian Water_Wheel",
+      "item.mutcreate.steel_water_wheel": "Steel Water_Wheel",
+      "block.mutcreate.steel_water_wheel": "Steel Water_Wheel",
+      "item.mutcreate.gilding_water_wheel": "Gilding Water_Wheel",
+      "block.mutcreate.gilding_water_wheel": "Gilding Water_Wheel",
+      "item.mutcreate.blue_diamond_water_wheel": "Blue Diamond Water_Wheel",
+      "block.mutcreate.blue_diamond_water_wheel": "Blue Diamond Water_Wheel",
+      "item.mutcreate.large_obsidian_water_wheel": "Large Obsidian Water Wheel",
+      "block.mutcreate.large_obsidian_water_wheel": "Large Obsidian Water Wheel"
+    },
+    "zh_cn": {
+      "item_group.mutcreate.mut_create": "更多锻造模板：齿轮力量",
+      "item.mutcreate.netherite_copper_diving_helmet": "下界合金铜潜水头盔",
+      "item.mutcreate.netherite_copper_diving_boots": "下界合金铜潜水靴",
+      "item.mutcreate.steel_diving_boots": "钢潜水靴",
+      "item.mutcreate.steel_diving_helmet": "钢潜水头盔",
+      "item.mutcreate.steel_backtank": "钢背罐",
+      "item.mutcreate.netherite_copper_backtank": "下界合金铜背罐",
+      "block.mutcreate.netherite_copper_backtank": "下界合金铜背罐",
+      "block.mutcreate.steel_backtank": "钢背罐",
+      "item.mutcreate.iron_diving_helmet": "铁潜水头盔",
+      "item.mutcreate.iron_diving_boots": "铁潜水靴",
+      "item.mutcreate.advanced_steel_diving_helmet": "精钢潜水头盔",
+      "item.mutcreate.advanced_steel_diving_boots": "精钢潜水靴",
+      "item.mutcreate.iron_backtank": "铁背罐",
+      "item.mutcreate.advanced_steel_backtank": "精钢背罐",
+      "block.mutcreate.iron_backtank": "铁背罐",
+      "block.mutcreate.advanced_steel_backtank": "精钢背罐",
+      "item.mutcreate.debris_log_water_wheel": "残骸木水车",
+      "block.mutcreate.debris_log_water_wheel": "残骸木水车",
+      "item.mutcreate.large_debris_log_water_wheel": "残骸木大型水车",
+      "block.mutcreate.large_debris_log_water_wheel": "残骸木大型水车",
+      "fluid.mutcreate.heavy_water": "重水",
+      "fluid_type.mutcreate.heavy_water": "重水",
+      "block.mutcreate.heavy_water": "重水",
+      "item.mutcreate.heavy_water_bucket": "重水桶",
+      "item.mutcreate.heavy_water_bucket.description_0": "为特殊水车提供额外的转速与应力加成。",
+      "item.mutcreate.obsidian_water_wheel": "黑曜石水车",
+      "block.mutcreate.obsidian_water_wheel": "黑曜石水车",
+      "item.mutcreate.steel_water_wheel": "钢水车",
+      "block.mutcreate.steel_water_wheel": "钢水车",
+      "item.mutcreate.gilding_water_wheel": "鎏金水车",
+      "block.mutcreate.gilding_water_wheel": "鎏金水车",
+      "item.mutcreate.blue_diamond_water_wheel": "蓝钻合金水车",
+      "block.mutcreate.blue_diamond_water_wheel": "蓝钻合金水车",
+      "item.mutcreate.large_obsidian_water_wheel": "大型黑曜石水车",
+      "block.mutcreate.large_obsidian_water_wheel": "大型黑曜石水车"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/mutcreate/init/MutcreateModFluidTypes.java",
+      "src/main/java/net/mcreator/mutcreate/init/MutcreateModFluids.java",
+      "src/main/java/net/mcreator/mutcreate/init/MutcreateModBlocks.java",
+      "src/main/java/net/mcreator/mutcreate/init/MutcreateModItems.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/com/xenrao/mcreate/util/DirectionHelper.java",
+      "src/main/java/com/xenrao/mcreate/events/KineticTickEvent.java",
+      "src/main/java/net/mcreator/mutcreate/MutcreateMod.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/java/com/xenrao/mcreate/custom/CustomKineticBlockEntity.java",
+      "src/main/java/com/xenrao/mcreate/client/McreateClientRenderer.java",
+      "src/main/java/com/xenrao/mcreate/events/GoggleTooltipEvent.java",
+      "src/main/java/net/mcreator/mutcreate/init/MutcreateModTabs.java",
+      "src/main/resources/mutcreate.mixins.json",
+      "src/main/java/com/xenrao/mcreate/client/McreateClientHandler.java",
+      "src/main/java/com/xenrao/mcreate/custom/CustomDirectionalKineticBlock.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "mutcreate",
+    "modName": "MUT Create Power",
+    "version": "1.0.0",
+    "description": "更多锻造模板的机械动力附属",
+    "author": "Lyingice",
+    "websiteURL": "https://mcreator.net",
+    "license": "MIT License",
+    "serverSideOnly": false,
+    "modPicture": "mutcreate",
+    "requiredMods": [
+      "mut"
+    ],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [
+      "create_",
+      "nexus_compiler",
+      "jei"
+    ],
+    "currentGenerator": "neoforge-1.21.1",
+    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
+    "modElementsPackage": "net.mcreator.mutcreate"
+  },
+  "mcreatorVersion": 202600113616
+}

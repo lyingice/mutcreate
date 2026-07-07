@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "mut:netherite_copper_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "create:copper_backtank"
+  },
+  "addition": {
+    "item": "minecraft:copper_block"
+  },
+  "result": {
+    "id": "mutcreate:netherite_copper_backtank",
+    "count": 1
+  }
+}

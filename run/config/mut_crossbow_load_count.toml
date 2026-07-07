@@ -1,0 +1,23 @@
+#弩装填数量配置
+#最终装填数量 = Stats默认值 + 全局额外 + 指定弩额外 + (多重装填附魔等级 × 每级增量)
+#全局额外装填数量，所有弩都会增加此数值
+#默认 0，即不额外增加
+# Default: 0
+# Range: 0 ~ 64
+global_extra_load_count = 0
+#多重装填附魔每级额外装填的数量
+#默认 1
+# Default: 1
+# Range: 1 ~ 64
+load_count_per_level = 1
+#指定弩的额外装填数量
+#格式: "modid:弩id=数量"，每行一个
+#此值会与全局额外装填数量加算
+#示例: "mut:heavy_crossbow=2" 表示 heavy_crossbow 在全局基础上再 +2
+per_crossbow_extra_load_counts = []
+#多重射击附魔每次射击消耗和发射的箭矢数量
+#仅当弩上有多重射击附魔时生效
+#默认 3，与原版多重射击一致
+# Default: 3
+# Range: 1 ~ 64
+multishot_count = 3

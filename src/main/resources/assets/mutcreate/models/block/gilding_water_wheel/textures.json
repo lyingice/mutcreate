@@ -1,0 +1,13 @@
+{
+    "parent": "create:block/large_wheels",
+    "ambientocclusion": false,
+    "textures": {
+		"axis": "create:block/axis",
+		"gearbox": "mutcreate:block/gilding_gearbox",
+		"axis_top": "create:block/axis_top",
+		"metal": "create:block/waterwheel_metal",
+		"log": "mut:block/gilding_block",
+		"planks": "mut:block/gilding_block",
+		"particle": "mutcreate:block/gilding_gearbox"
+    }
+}

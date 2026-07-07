@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "mutcreate:netherite_copper_diving_boots",
+    "mutcreate:advanced_steel_diving_boots",
+    "mutcreate:steel_diving_boots",
+    "mutcreate:iron_diving_boots"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "mutcreate:debris_log_water_wheel",
+    "mutcreate:large_debris_log_water_wheel",
+    "mutcreate:large_debris_log_water_wheel_structural",
+    "mutcreate:obsidian_water_wheel",
+    "mutcreate:large_obsidian_water_wheel",
+    "mutcreate:large_obsidian_water_wheel_structural",
+    "mutcreate:steel_water_wheel",
+    "mutcreate:gilding_water_wheel",
+    "mutcreate:blue_diamond_water_wheel",
+    "mutcreate:steel_backtank",
+    "mutcreate:advanced_steel_backtank",
+    "mutcreate:netherite_copper_backtank",
+    "mutcreate:iron_backtank"
+  ]
+}
